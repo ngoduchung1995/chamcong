@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnWorkers"
+        style="@style/Widget.Material3.Button"
+        android:text="Quản lý thợ"
+        android:textSize="18sp"
+        android:layout_width="match_parent"
+        android:layout_height="64dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnProject"
+        style="@style/Widget.Material3.Button"
+        android:text="Quản lý công trình"
+        android:layout_marginTop="12dp"
+        android:textSize="18sp"
+        android:layout_width="match_parent"
+        android:layout_height="64dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCalendar"
+        style="@style/Widget.Material3.Button"
+        android:text="Chấm công"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="64dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSummary"
+        style="@style/Widget.Material3.Button"
+        android:text="Công hàng tháng"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="64dp" />
+</LinearLayout>
